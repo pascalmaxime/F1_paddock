@@ -1,0 +1,11 @@
+# sauvegardes .tgz des livraisons (hors dépôt)
+archives/
+node_modules/
+dist/
+release/
+.cache/
+paddock-manager/public/data/
+.DS_Store
+*.log
+*.tgz
+*.tar.gz

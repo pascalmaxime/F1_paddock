@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+public/data/
+.DS_Store
+*.log
+.cache/
+*.tar.gz
+*.tgz
